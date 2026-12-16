@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="غيث">
+  <circle cx="112" cy="112" r="40" fill="#EEB08B"/>
+  <path d="M26 132V72a54 54 0 0 1 108 0v60z" fill="#2E5E67"/>
+  <path d="M42 132V74a38 38 0 0 1 76 0v58z" fill="#1F3F47"/>
+  <path d="M80 44C80 44 57 73 57 90a23 23 0 0 0 46 0C103 73 80 44 80 44z" fill="#D8835C"/>
+  <path d="M68 91a12 12 0 0 0 8.5 11.5" fill="none" stroke="#F6E7D5" stroke-width="3.4" stroke-linecap="round"/>
+  <rect x="20" y="132" width="120" height="6" rx="3" fill="#B35934"/>
+</svg>
